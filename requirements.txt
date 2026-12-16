@@ -1,31 +1,5 @@
-# Python_ICVIS: environment for the ICVIS course (Python 3.11 to 3.13, 3.13 recommended)
-# All labs
-numpy
-matplotlib
+# Python_ICVIS project (Python 3.11 to 3.13, 3.13 recommended)
+# Don't need to install the rest, it will download automatically
+# Just verify that the dependencies are installed correctly
 ipykernel
-ipywidgets
-# Lab1, Lab4, Lab6
-opencv-python>=4.8,<5   # OpenCV 5 removed cv2.CascadeClassifier (Haar cascades, Lab1)
-# Lab1
-scipy
-scikit-image
-# Lab1, Lab2, Lab3, Lab6
-scikit-learn
-# Lab2, Lab3, Lab6
-pillow
-# Lab2, Lab3, Lab4, Lab6
-torch
-torchvision
-# Lab2
-torchinfo
-# Lab3
-pandas
-transformers
-# Lab4, Lab6
 ultralytics
-# Lab4
-pycocotools
-# Lab6
-deep-sort-realtime
-lap
-filterpy
